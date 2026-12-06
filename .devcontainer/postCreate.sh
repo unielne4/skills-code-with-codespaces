@@ -1,0 +1,1 @@
+#!/bin/bashsudo apt-get updatesudo apt-get install -y slecho "export PATH=$PATH:/usr/games" >> ~/.bashrcecho "export PATH=$PATH:/usr/games" >> ~/.zshrc
